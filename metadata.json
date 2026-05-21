@@ -1,0 +1,6 @@
+{
+  "name": "Remix: PKI Simulator",
+  "description": "An interactive educational platform for simulating Public Key Infrastructure (PKI), certificate authorities, digital signatures, and trust chains.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
